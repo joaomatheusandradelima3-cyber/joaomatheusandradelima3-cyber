@@ -4,6 +4,7 @@ Sou João Matheus, estudante de Desenvolvimento de Sistemas na escola EEEP Maria
 - 🕰 Nascimento: 04/01/2011 (15 anos)
 - 📚 Escola: EEEP Maria Carmem Vieira Moreira
 
+<img width="742" height="226" alt="image" src="https://github.com/user-attachments/assets/45d7b24e-4c91-4239-88e3-8b0a5a25855a" />
 
 Linguagens que sei:
 - Python
