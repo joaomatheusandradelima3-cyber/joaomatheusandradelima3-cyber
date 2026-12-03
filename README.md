@@ -5,3 +5,6 @@ Sou João Matheus, estudante de Desenvolvimento de Sistemas na escola EEEP Maria
 - 📚 Escola: EEEP Maria Carmem Vieira Moreira
 - ✉️ E-mail: joaomatheusandradelima3@gmail.com
 - 📞 Telefone: (85) 99449-2315
+
+Linguagens que sei:
+- Python
