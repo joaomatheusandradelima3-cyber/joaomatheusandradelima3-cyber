@@ -7,4 +7,4 @@ Sou João Matheus, estudante de Desenvolvimento de Sistemas na escola EEEP Maria
 <img width="742" height="226" alt="image" src="https://github.com/user-attachments/assets/45d7b24e-4c91-4239-88e3-8b0a5a25855a" />
 
 Linguagens que sei:
-- Python <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/d327d4b5-84e2-40c5-b77a-f928abc5faa0" />
+- Python <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/d327d4b5-84e2-40c5-b77a-f928abc5faa0" />
